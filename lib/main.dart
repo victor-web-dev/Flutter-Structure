@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:trilhaap/pages/counting.dart';
 import 'package:trilhaap/pages/parent_statefulcycle.dart';
 import 'package:trilhaap/pages/widget_content.dart';
 import 'package:trilhaap/pages/widget_layout.dart';
@@ -55,6 +56,12 @@ class ListContents extends StatelessWidget {
       icon: Icons.sync,
       description: "Understanding the life cycles of a widget",
       goToPage: ParentStatefulcycle(),
+    ),
+    CatalogItem(
+      title: "Counting - setState",
+      icon: Icons.refresh,
+      description: "Counter example using setState and state management",
+      goToPage: Counting(),
     ),
   ];
 
