@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:trilhaap/pages/stateful_cycle.dart';
+import 'package:trilhaap/pages/parent_statefulcycle.dart';
 import 'package:trilhaap/pages/widget_content.dart';
 import 'package:trilhaap/pages/widget_layout.dart';
 
@@ -54,7 +54,7 @@ class ListContents extends StatelessWidget {
       title: "Life Cycles, Stateful cycle",
       icon: Icons.sync,
       description: "Understanding the life cycles of a widget",
-      goToPage: StatefulCycle(),
+      goToPage: ParentStatefulcycle(),
     ),
   ];
 

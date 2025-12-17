@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 class StatefulCycle extends StatefulWidget {
-  const StatefulCycle({super.key});
+  final Color color;
+  const StatefulCycle({super.key, required this.color});
 
   @override
   State<StatefulCycle> createState() => _StatefulCycleState();
@@ -35,6 +36,13 @@ class _StatefulCycleState extends State<StatefulCycle> {
   @override
   Widget build(BuildContext context) {
     print("Widget built or rebuilt.");
-    return const Placeholder();
+    return Container(
+      height: 200,
+      width: 200,
+      color: widget.color,
+      child: Center(
+        child: Text("Current Color", style: TextStyle(color: Colors.white)),
+      ),
+    );
   }
 }
